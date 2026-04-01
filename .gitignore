@@ -1,0 +1,8 @@
+.env
+seen_items.json
+settings.json
+config.json
+venv/
+__pycache__/
+*.pyc
+.claude/
